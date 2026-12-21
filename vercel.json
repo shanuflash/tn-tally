@@ -3,5 +3,8 @@
     "app/api/scrape-progress/route.ts": {
       "maxDuration": 300
     }
-  }
+  },
+  "regions": [
+    "bom1"
+  ]
 }
